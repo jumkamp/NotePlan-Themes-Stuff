@@ -2,10 +2,10 @@
 
 Two [NotePlan](https://noteplan.co/) themes inspired by Claude’s warm neutrals and terracotta accents. Both use Avenir Next for notes and Menlo for code. Switch between light and dark without changing the markup in your notes.
 
-| Theme | Appearance | Download |
-| --- | --- | --- |
-| Claude NP Light | Warm ivory, charcoal text and soft pastel highlights | [Light JSON](https://github.com/jumkamp/NotePlan-Themes-Stuff/raw/refs/heads/main/themes/Claude%20NP%20Light.json) |
-| Claude NP Dark | Warm charcoal, off-white text and muted highlights | [Dark JSON](https://github.com/jumkamp/NotePlan-Themes-Stuff/raw/refs/heads/main/themes/Claude%20NP%20Dark.json) |
+| Claude NP Light | Claude NP Dark |
+| :---: | :---: |
+| [![Light theme with colored tasks and highlights on ivory](screenshots/claude-np-light.png)](screenshots/claude-np-light.png) | [![Dark theme with colored tasks and highlights on charcoal](screenshots/claude-np-dark.png)](screenshots/claude-np-dark.png) |
+| [Download Light JSON](https://github.com/jumkamp/NotePlan-Themes-Stuff/raw/refs/heads/main/themes/Claude%20NP%20Light.json) | [Download Dark JSON](https://github.com/jumkamp/NotePlan-Themes-Stuff/raw/refs/heads/main/themes/Claude%20NP%20Dark.json) |
 
 ## Installation on macOS
 
