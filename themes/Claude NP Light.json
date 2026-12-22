@@ -1,0 +1,1510 @@
+{
+  "author": {
+    "name": "Julian Mühlenkamp (jumkamp)"
+  },
+  "name": "Claude NP Light",
+  "editor": {
+    "toolbarBackgroundColor": "#F0EEE6",
+    "tintColor": "#C15F3C",
+    "timeBlockColor": "#C15F3C",
+    "menuItemColor": "#30302E",
+    "toolbarIconColor": "#484740",
+    "tintColor2": "#365F9D",
+    "altBackgroundColor": "#F0EEE6",
+    "shouldOverwriteFont": false,
+    "backgroundColor": "#FAF9F5",
+    "textColor": "#30302E",
+    "sidebarIconColorOverride": "#C15F3C",
+    "sidebarFolderColorOverride": "#C15F3C"
+  },
+  "style": "Light",
+  "styles": {
+    "body": {
+      "font": "AvenirNext-Regular",
+      "size": 16,
+      "color": "#30302E"
+    },
+    "title1": {
+      "color": "#141413",
+      "size": 32,
+      "font": "AvenirNext-Bold"
+    },
+    "title2": {
+      "color": "#141413",
+      "size": 26,
+      "font": "AvenirNext-Bold"
+    },
+    "title3": {
+      "color": "#30302E",
+      "size": 22,
+      "font": "AvenirNext-DemiBold"
+    },
+    "title4": {
+      "color": "#484740",
+      "size": 18,
+      "font": "AvenirNext-DemiBold"
+    },
+    "title-mark1": {
+      "color": "#A34626",
+      "size": 32,
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "title-mark2": {
+      "color": "#A34626",
+      "size": 26,
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "title-mark3": {
+      "color": "#A34626",
+      "size": 22,
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "title-mark4": {
+      "color": "#A34626",
+      "size": 18,
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "working-on": {
+      "color": "#0E5359",
+      "backgroundColor": "#D3ECEB",
+      "borderRadius": 6
+    },
+    "flagged-1": {
+      "color": "#614508",
+      "backgroundColor": "#F8E9BB",
+      "borderRadius": 6
+    },
+    "flagged-2": {
+      "color": "#793119",
+      "backgroundColor": "#F7DDCB",
+      "borderRadius": 6
+    },
+    "flagged-3": {
+      "color": "#FFFFFF",
+      "backgroundColor": "#A33832",
+      "borderRadius": 6
+    },
+    "code": {
+      "size": 15,
+      "backgroundColor": "#EFEDE6",
+      "font": "Menlo-Regular",
+      "color": "#A34626",
+      "borderRadius": 4
+    },
+    "code-left-backtick": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "code-right-backtick": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "tabbed": {
+      "headIndent": 43
+    },
+    "hashtag": {
+      "backgroundColor": "#F7DDCB",
+      "color": "#793119",
+      "borderRadius": 8
+    },
+    "attag": {
+      "backgroundColor": "#D3ECEB",
+      "color": "#0E5359",
+      "borderRadius": 8
+    },
+    "underline": {
+      "underlineStyle": 2,
+      "underlineColor": "#A34626"
+    },
+    "underline-left-tilde": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "underline-right-tilde": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "italic": {
+      "type": "italic",
+      "color": "#895061",
+      "font": "AvenirNext-Italic"
+    },
+    "italic-left-mark": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "italic-right-mark": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "bold": {
+      "type": "bold",
+      "font": "AvenirNext-Bold",
+      "color": "#141413"
+    },
+    "bold-left-mark": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "bold-right-mark": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "boldItalic": {
+      "type": "bolditalic",
+      "color": "#A34626",
+      "font": "AvenirNext-BoldItalic"
+    },
+    "boldItalic-left-mark": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "boldItalic-right-mark": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "strikethrough": {
+      "color": "#706F67",
+      "strikethroughColor": "#706F67",
+      "strikethroughStyle": 1
+    },
+    "strikethrough-left-tilde": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "strikethrough-right-tilde": {
+      "color": "#A34626",
+      "isMarkdownCharacter": true,
+      "isHiddenWithoutCursor": true,
+      "isRevealOnCursorRange": true
+    },
+    "checked": {
+      "color": "#706F67",
+      "headIndent": 33
+    },
+    "checked-canceled": {
+      "regex": "(^\\h*[\\*\\-\\+]{1} |^\\h*[0-9]+[\\.\\)] )(\\[\\-\\] )(.*)",
+      "matchPosition": 0,
+      "color": "#AC3834",
+      "headIndent": 33,
+      "strikethroughStyle": 1
+    },
+    "checked-scheduled": {
+      "regex": "(^\\h*[\\*\\-\\+]{1} |^\\h*[0-9]+[\\.\\)] )(\\[\\>\\] )(.*)",
+      "matchPosition": 0,
+      "color": "#365F9D",
+      "headIndent": 33
+    },
+    "todo": {
+      "color": "#A34626",
+      "headIndent": 33,
+      "size": 16
+    },
+    "checked-todo-characters": {
+      "headIndent": 33,
+      "size": 16
+    },
+    "quote-mark": {
+      "color": "#706F67",
+      "headIndent": 33,
+      "size": 16
+    },
+    "quote-content": {
+      "color": "#706F67",
+      "type": "italic",
+      "font": "AvenirNext-Italic",
+      "headIndent": 33
+    },
+    "question-line": {
+      "regex": "^(\\h*\\?)(.*)$",
+      "matchPosition": 1,
+      "color": "#886009",
+      "font": "AvenirNext-DemiBold"
+    },
+    "question-text": {
+      "regex": "^(\\h*\\?)(.*)$",
+      "matchPosition": 2,
+      "color": "#886009",
+      "font": "AvenirNext-Regular"
+    },
+    "important-line": {
+      "regex": "^(\\h*!)(.*)$",
+      "matchPosition": 1,
+      "color": "#AC3834",
+      "font": "AvenirNext-DemiBold"
+    },
+    "important-text": {
+      "regex": "^(\\h*!)(.*)$",
+      "matchPosition": 2,
+      "color": "#AC3834",
+      "font": "AvenirNext-Regular"
+    },
+    "discussed-symbol": {
+      "regex": "^\\h*//",
+      "matchPosition": 0,
+      "color": "#A13D69",
+      "font": "AvenirNext-DemiBold"
+    },
+    "discussed-text": {
+      "regex": "^\\h*//(.*)$",
+      "matchPosition": 1,
+      "color": "#A13D69",
+      "font": "AvenirNext-Regular"
+    },
+    "insight-symbol": {
+      "regex": "^(\\h*--)(.*)$",
+      "matchPosition": 1,
+      "color": "#116D75",
+      "font": "AvenirNext-DemiBold"
+    },
+    "insight-text": {
+      "regex": "^(\\h*--)(.*)$",
+      "matchPosition": 2,
+      "color": "#116D75",
+      "font": "AvenirNext-Regular"
+    },
+    "highlighted": {
+      "matchPosition": 2,
+      "color": "#793119",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "backgroundColor": "#F7DDCB",
+      "leftBorderPadding": 6
+    },
+    "highlighted-left-marker": {
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-right-marker": {
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-0": {
+      "backgroundColor": "#F8DAD5",
+      "matchPosition": 2,
+      "color": "#782321",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=0=)(.*?)(=0=)"
+    },
+    "highlighted-0-left-marker": {
+      "regex": "(=0=)(.*?)(=0=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-0-right-marker": {
+      "regex": "(=0=)(.*?)(=0=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-1": {
+      "backgroundColor": "#EAE0F7",
+      "matchPosition": 2,
+      "color": "#533577",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=1=)(.*?)(=1=)"
+    },
+    "highlighted-1-left-marker": {
+      "regex": "(=1=)(.*?)(=1=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-1-right-marker": {
+      "regex": "(=1=)(.*?)(=1=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-2": {
+      "backgroundColor": "#D3ECEB",
+      "matchPosition": 2,
+      "color": "#0E5359",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=2=)(.*?)(=2=)"
+    },
+    "highlighted-2-left-marker": {
+      "regex": "(=2=)(.*?)(=2=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-2-right-marker": {
+      "regex": "(=2=)(.*?)(=2=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-3": {
+      "backgroundColor": "#F8E9BB",
+      "matchPosition": 2,
+      "color": "#614508",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=3=)(.*?)(=3=)"
+    },
+    "highlighted-3-left-marker": {
+      "regex": "(=3=)(.*?)(=3=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-3-right-marker": {
+      "regex": "(=3=)(.*?)(=3=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-4": {
+      "backgroundColor": "#DFEDD4",
+      "matchPosition": 2,
+      "color": "#2A5527",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=4=)(.*?)(=4=)"
+    },
+    "highlighted-4-left-marker": {
+      "regex": "(=4=)(.*?)(=4=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-4-right-marker": {
+      "regex": "(=4=)(.*?)(=4=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-5": {
+      "backgroundColor": "#F7DDCB",
+      "matchPosition": 2,
+      "color": "#793119",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=5=)(.*?)(=5=)"
+    },
+    "highlighted-5-left-marker": {
+      "regex": "(=5=)(.*?)(=5=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-5-right-marker": {
+      "regex": "(=5=)(.*?)(=5=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-6": {
+      "backgroundColor": "#DCE7F8",
+      "matchPosition": 2,
+      "color": "#244778",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=6=)(.*?)(=6=)"
+    },
+    "highlighted-6-left-marker": {
+      "regex": "(=6=)(.*?)(=6=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-6-right-marker": {
+      "regex": "(=6=)(.*?)(=6=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-7": {
+      "backgroundColor": "#F6DDEA",
+      "matchPosition": 2,
+      "color": "#782A4C",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=7=)(.*?)(=7=)"
+    },
+    "highlighted-7-left-marker": {
+      "regex": "(=7=)(.*?)(=7=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-7-right-marker": {
+      "regex": "(=7=)(.*?)(=7=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-purple": {
+      "backgroundColor": "#EAE0F7",
+      "matchPosition": 2,
+      "color": "#533577",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=p=)(.*?)(==)"
+    },
+    "highlighted-purple-left-marker": {
+      "regex": "(=p=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-purple-right-marker": {
+      "regex": "(=p=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-cyan": {
+      "backgroundColor": "#D3ECEB",
+      "matchPosition": 2,
+      "color": "#0E5359",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=c=)(.*?)(==)"
+    },
+    "highlighted-cyan-left-marker": {
+      "regex": "(=c=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-cyan-right-marker": {
+      "regex": "(=c=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-yellow": {
+      "backgroundColor": "#F8E9BB",
+      "matchPosition": 2,
+      "color": "#614508",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=y=)(.*?)(==)"
+    },
+    "highlighted-yellow-left-marker": {
+      "regex": "(=y=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-yellow-right-marker": {
+      "regex": "(=y=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-green": {
+      "backgroundColor": "#DFEDD4",
+      "matchPosition": 2,
+      "color": "#2A5527",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=g=)(.*?)(==)"
+    },
+    "highlighted-green-left-marker": {
+      "regex": "(=g=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-green-right-marker": {
+      "regex": "(=g=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-red": {
+      "backgroundColor": "#F8DAD5",
+      "matchPosition": 2,
+      "color": "#782321",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=r=)(.*?)(==)"
+    },
+    "highlighted-red-left-marker": {
+      "regex": "(=r=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-red-right-marker": {
+      "regex": "(=r=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-orange": {
+      "backgroundColor": "#F7DDCB",
+      "matchPosition": 2,
+      "color": "#793119",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=o=)(.*?)(==)"
+    },
+    "highlighted-orange-left-marker": {
+      "regex": "(=o=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-orange-right-marker": {
+      "regex": "(=o=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-pink": {
+      "backgroundColor": "#F6DDEA",
+      "matchPosition": 2,
+      "color": "#782A4C",
+      "borderRadius": 6,
+      "isFullWidthBorder": false,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=pk=)(.*?)(==)"
+    },
+    "highlighted-pink-left-marker": {
+      "regex": "(=pk=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-pink-right-marker": {
+      "regex": "(=pk=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-0": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:0:)(.*?)(:0:)",
+      "color": "#AC3834"
+    },
+    "text-0-left": {
+      "regex": "(:0:)(.*?)(:0:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-0-right": {
+      "regex": "(:0:)(.*?)(:0:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-1": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:1:)(.*?)(:1:)",
+      "color": "#714D9D"
+    },
+    "text-1-left": {
+      "regex": "(:1:)(.*?)(:1:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-1-right": {
+      "regex": "(:1:)(.*?)(:1:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-2": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:2:)(.*?)(:2:)",
+      "color": "#116D75"
+    },
+    "text-2-left": {
+      "regex": "(:2:)(.*?)(:2:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-2-right": {
+      "regex": "(:2:)(.*?)(:2:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-3": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:3:)(.*?)(:3:)",
+      "color": "#886009"
+    },
+    "text-3-left": {
+      "regex": "(:3:)(.*?)(:3:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-3-right": {
+      "regex": "(:3:)(.*?)(:3:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-4": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:4:)(.*?)(:4:)",
+      "color": "#3E7036"
+    },
+    "text-4-left": {
+      "regex": "(:4:)(.*?)(:4:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-4-right": {
+      "regex": "(:4:)(.*?)(:4:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-5": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:5:)(.*?)(:5:)",
+      "color": "#A34626"
+    },
+    "text-5-left": {
+      "regex": "(:5:)(.*?)(:5:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-5-right": {
+      "regex": "(:5:)(.*?)(:5:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-6": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:6:)(.*?)(:6:)",
+      "color": "#365F9D"
+    },
+    "text-6-left": {
+      "regex": "(:6:)(.*?)(:6:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-6-right": {
+      "regex": "(:6:)(.*?)(:6:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-7": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:7:)(.*?)(:7:)",
+      "color": "#A13D69"
+    },
+    "text-7-left": {
+      "regex": "(:7:)(.*?)(:7:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-7-right": {
+      "regex": "(:7:)(.*?)(:7:)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-purple": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:p:)(.*?)(::)",
+      "color": "#714D9D"
+    },
+    "text-purple-left": {
+      "regex": "(:p:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-purple-right": {
+      "regex": "(:p:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-cyan": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:c:)(.*?)(::)",
+      "color": "#116D75"
+    },
+    "text-cyan-left": {
+      "regex": "(:c:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-cyan-right": {
+      "regex": "(:c:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-yellow": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:y:)(.*?)(::)",
+      "color": "#886009"
+    },
+    "text-yellow-left": {
+      "regex": "(:y:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-yellow-right": {
+      "regex": "(:y:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-green": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:g:)(.*?)(::)",
+      "color": "#3E7036"
+    },
+    "text-green-left": {
+      "regex": "(:g:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-green-right": {
+      "regex": "(:g:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-red": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:r:)(.*?)(::)",
+      "color": "#AC3834"
+    },
+    "text-red-left": {
+      "regex": "(:r:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-red-right": {
+      "regex": "(:r:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-orange": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:o:)(.*?)(::)",
+      "color": "#A34626"
+    },
+    "text-orange-left": {
+      "regex": "(:o:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-orange-right": {
+      "regex": "(:o:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "todo-tilde-text": {
+      "regex": "(?m)^\\h*(\\*\\h+(?:\\[ \\]\\h+)?~\\h+[^\\r\\n]+)",
+      "matchPosition": 1,
+      "color": "#244778",
+      "backgroundColor": "#DCE7F8",
+      "borderRadius": 4,
+      "inlineBorder": true,
+      "isFullWidthBorder": false
+    },
+    "todo-double-slash-text": {
+      "regex": "(?m)^\\h*(\\*\\h+(?:\\[ \\]\\h+)?//\\h+[^\\r\\n]+)",
+      "matchPosition": 1,
+      "color": "#2A5527",
+      "backgroundColor": "#DFEDD4",
+      "borderRadius": 4,
+      "inlineBorder": true,
+      "isFullWidthBorder": false
+    },
+    "highlighted-0-full-width": {
+      "backgroundColor": "#F8DAD5",
+      "matchPosition": 2,
+      "color": "#782321",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=00=)(.*?)(=00=)"
+    },
+    "highlighted-0-full-width-left-marker": {
+      "regex": "(=00=)(.*?)(=00=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-0-full-width-right-marker": {
+      "regex": "(=00=)(.*?)(=00=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-1-full-width": {
+      "backgroundColor": "#EAE0F7",
+      "matchPosition": 2,
+      "color": "#533577",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=11=)(.*?)(=11=)"
+    },
+    "highlighted-1-full-width-left-marker": {
+      "regex": "(=11=)(.*?)(=11=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-1-full-width-right-marker": {
+      "regex": "(=11=)(.*?)(=11=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-2-full-width": {
+      "backgroundColor": "#D3ECEB",
+      "matchPosition": 2,
+      "color": "#0E5359",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=22=)(.*?)(=22=)"
+    },
+    "highlighted-2-full-width-left-marker": {
+      "regex": "(=22=)(.*?)(=22=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-2-full-width-right-marker": {
+      "regex": "(=22=)(.*?)(=22=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-3-full-width": {
+      "backgroundColor": "#F8E9BB",
+      "matchPosition": 2,
+      "color": "#614508",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=33=)(.*?)(=33=)"
+    },
+    "highlighted-3-full-width-left-marker": {
+      "regex": "(=33=)(.*?)(=33=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-3-full-width-right-marker": {
+      "regex": "(=33=)(.*?)(=33=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-4-full-width": {
+      "backgroundColor": "#DFEDD4",
+      "matchPosition": 2,
+      "color": "#2A5527",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=44=)(.*?)(=44=)"
+    },
+    "highlighted-4-full-width-left-marker": {
+      "regex": "(=44=)(.*?)(=44=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-4-full-width-right-marker": {
+      "regex": "(=44=)(.*?)(=44=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-5-full-width": {
+      "backgroundColor": "#F7DDCB",
+      "matchPosition": 2,
+      "color": "#793119",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=55=)(.*?)(=55=)"
+    },
+    "highlighted-5-full-width-left-marker": {
+      "regex": "(=55=)(.*?)(=55=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-5-full-width-right-marker": {
+      "regex": "(=55=)(.*?)(=55=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-6-full-width": {
+      "backgroundColor": "#DCE7F8",
+      "matchPosition": 2,
+      "color": "#244778",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=66=)(.*?)(=66=)"
+    },
+    "highlighted-6-full-width-left-marker": {
+      "regex": "(=66=)(.*?)(=66=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-6-full-width-right-marker": {
+      "regex": "(=66=)(.*?)(=66=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-7-full-width": {
+      "backgroundColor": "#F6DDEA",
+      "matchPosition": 2,
+      "color": "#782A4C",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=77=)(.*?)(=77=)"
+    },
+    "highlighted-7-full-width-left-marker": {
+      "regex": "(=77=)(.*?)(=77=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-7-full-width-right-marker": {
+      "regex": "(=77=)(.*?)(=77=)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-purple-full-width": {
+      "backgroundColor": "#EAE0F7",
+      "matchPosition": 2,
+      "color": "#533577",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=pp=)(.*?)(==)"
+    },
+    "highlighted-purple-full-width-left-marker": {
+      "regex": "(=pp=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-purple-full-width-right-marker": {
+      "regex": "(=pp=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-cyan-full-width": {
+      "backgroundColor": "#D3ECEB",
+      "matchPosition": 2,
+      "color": "#0E5359",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=cc=)(.*?)(==)"
+    },
+    "highlighted-cyan-full-width-left-marker": {
+      "regex": "(=cc=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-cyan-full-width-right-marker": {
+      "regex": "(=cc=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-yellow-full-width": {
+      "backgroundColor": "#F8E9BB",
+      "matchPosition": 2,
+      "color": "#614508",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=yy=)(.*?)(==)"
+    },
+    "highlighted-yellow-full-width-left-marker": {
+      "regex": "(=yy=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-yellow-full-width-right-marker": {
+      "regex": "(=yy=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-green-full-width": {
+      "backgroundColor": "#DFEDD4",
+      "matchPosition": 2,
+      "color": "#2A5527",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=gg=)(.*?)(==)"
+    },
+    "highlighted-green-full-width-left-marker": {
+      "regex": "(=gg=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-green-full-width-right-marker": {
+      "regex": "(=gg=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-red-full-width": {
+      "backgroundColor": "#F8DAD5",
+      "matchPosition": 2,
+      "color": "#782321",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=rr=)(.*?)(==)"
+    },
+    "highlighted-red-full-width-left-marker": {
+      "regex": "(=rr=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-red-full-width-right-marker": {
+      "regex": "(=rr=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-orange-full-width": {
+      "backgroundColor": "#F7DDCB",
+      "matchPosition": 2,
+      "color": "#793119",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=oo=)(.*?)(==)"
+    },
+    "highlighted-orange-full-width-left-marker": {
+      "regex": "(=oo=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-orange-full-width-right-marker": {
+      "regex": "(=oo=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "highlighted-pink-full-width": {
+      "backgroundColor": "#F6DDEA",
+      "matchPosition": 2,
+      "color": "#782A4C",
+      "borderRadius": 6,
+      "isFullWidthBorder": true,
+      "isRevealOnCursorRange": true,
+      "inlineBorder": true,
+      "rightBorderPadding": 6,
+      "leftBorderPadding": 6,
+      "regex": "(=pkpk=)(.*?)(==)"
+    },
+    "highlighted-pink-full-width-left-marker": {
+      "regex": "(=pkpk=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "highlighted-pink-full-width-right-marker": {
+      "regex": "(=pkpk=)(.*?)(==)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    },
+    "text-pink": {
+      "isRevealOnCursorRange": true,
+      "matchPosition": 2,
+      "regex": "(:pk:)(.*?)(::)",
+      "color": "#A13D69"
+    },
+    "text-pink-left": {
+      "regex": "(:pk:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 1,
+      "color": "#A34626"
+    },
+    "text-pink-right": {
+      "regex": "(:pk:)(.*?)(::)",
+      "isRevealOnCursorRange": true,
+      "isHiddenWithoutCursor": true,
+      "isMarkdownCharacter": true,
+      "matchPosition": 3,
+      "color": "#A34626"
+    }
+  }
+}
